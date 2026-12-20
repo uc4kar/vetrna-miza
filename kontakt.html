@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="sl">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Kontakt – stopi v stik | Vetrna miza</title>
+    <meta content="Pošlji Vetrni mizi iz Grosuplja vprašanje, predlog ali idejo za sodelovanje." name="description">
+    <!-- Naslov in opis, ki se prikažeta pri deljenju povezave. -->
+    <meta content="website" property="og:type">
+    <meta content="Kontakt – stopi v stik | Vetrna miza" property="og:title">
+    <meta content="Pošlji Vetrni mizi iz Grosuplja vprašanje, predlog ali idejo za sodelovanje." property="og:description">
+    <meta content="#f6f7fb" name="theme-color">
+    <link href="assets/znak.svg" rel="icon" type="image/svg+xml"> 
+
+    <link href="slog.css" rel="stylesheet">
+  </head>
+
+  <body id="vrh">
+
+    <a class="preskoci-na-vsebino" href="#vsebina">Preskoči na vsebino</a>
+    <div class="okvir-strani">
+
+      <header class="glava-strani">
+        <a aria-label="Vetrna miza, domov" class="ime-organizacije" href="index.html">
+          <img alt="" height="29" src="assets/znak.svg" width="29">
+          <span>VETRNA MIZA<span class="pika-imena">.</span></span>
+        </a>
+        <nav class="glavni-meni" aria-label="Glavna navigacija">
+          <a class="povezava-menija" href="index.html">Home</a>
+          <a class="povezava-menija" href="about.html">About</a>
+          <a class="povezava-menija" href="preference.html">Preference</a>
+          <a aria-current="page" class="povezava-menija trenutna" href="kontakt.html">Kontakt</a>
+        </nav>
+
+        <a class="gumb-v-glavi" href="kontakt.html">POVEŽI SE <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main id="vsebina">
+        <section class="uvod-podstrani" aria-labelledby="naslov-kontakta">
+          <div class="oznaka-podstrani">
+            <span>ZAČNIMO POGOVOR</span>
+          </div>
+          <div class="mreza-podstrani manjsa-mreza" aria-hidden="true">
+            <img alt="" src="assets/mreza.svg">
+          </div>
+          <h1 id="naslov-kontakta">POVEJ<br><em>SVOJO IDEJO.</em></h1>
+          <p>Vprašanje, predlog ali povabilo k sodelovanju? Veseli bomo tvojega sporočila.</p>
+          <span aria-hidden="true" class="velik-napis-v-ozadju">KONTAKT.</span>
+        </section>
+
+        <section class="vsebinski-odsek odsek-kontakta">
+          <div class="oznaka-odseka">[ KONTAKT / VETRNA MIZA ]</div>
+          <div class="postavitev-kontakta">
+            <div class="besedilo-kontakta">
+              <h2>VSE SE ZAČNE<br>S <em>POZDRAVOM.</em></h2>
+              <p> 
+                Izpolni obrazec in pripravi sporočilo za Vetrno mizo. Po kliku na gumb se bo
+                odprl tvoj privzeti e-poštni program, kjer izbereš prejemnika in sporočilo
+                pošlješ.
+              </p>
+              <div class="podatki-kontakta">
+                <div>
+                  <span>LOKACIJA</span>
+                  <strong>Grosuplje, Slovenija</strong>
+                </div>
+                <div>
+                  <span>ZA KOGA</span>
+                  <strong>Za radovedne, ustvarjalne in povezovalne ljudi.</strong>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Mailto odpre e-poštni program, sporočila pa ne pošlje sam. --> 
+            <form
+              class="kontaktni-obrazec"
+              action="mailto:"
+              method="post"
+              enctype="text/plain"
+              aria-label="Kontaktni obrazec"
+            >
+              <span class="glava-obrazca">NOVO SPOROČILO <span>01 — 03</span></span>
+
+              <div class="polje-obrazca">
+                <label for="ime">Tvoje ime <span aria-hidden="true">*</span></label>
+                <input
+                  autocomplete="name"
+                  id="ime"
+                  name="Ime"
+                  placeholder="Kako ti je ime?"
+                  required
+                  type="text"
+                >
+              </div>
+              <div class="polje-obrazca">
+                <label for="eposta">E-poštni naslov <span aria-hidden="true">*</span></label>
+                <input
+                  autocomplete="email"
+                  id="eposta"
+                  name="E-posta"
+                  placeholder="ime@primer.si"
+                  required
+                  type="email"
+                >
+              </div>
+              <div class="polje-obrazca">
+                <label for="sporocilo">Sporočilo</label>
+                <textarea id="sporocilo" name="Sporocilo" placeholder="Povej nam, kaj imaš v mislih ..." rows="6"></textarea>
+              </div>
+              <p class="opomba-obrazca"><span aria-hidden="true">*</span> Obvezni polji. Obrazec ne shranjuje podatkov na strežnik in ne pošilja sporočila samodejno.</p>
+              <button class="gumb-za-oddajo" type="submit">PRIPRAVI SPOROČILO <span aria-hidden="true">↗</span></button>
+            </form>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="noga-strani">
+        <div class="zgornji-del-noge">
+          <a aria-label="Vetrna miza, na naslovnico" class="ime-v-nogi" href="index.html">VETRNA<span>MIZA</span><span class="pika-imena">.</span></a>
+          <p>Prostor za ideje, ljudi in povezovanja.<br>Ustvarjamo v Grosupljem.</p>
+          <nav aria-label="Navigacija v nogi">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="preference.html">Preference</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+        </div>
+        <div class="spodnji-del-noge">
+          <span>© 2026 Vetrna miza · Grosuplje, Slovenija</span>
+          <span>Avtorica spletne strani: <strong>Klara Povše</strong></span>
+          <a href="#vrh">NAZAJ NA VRH ↑</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
